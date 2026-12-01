@@ -1,0 +1,57 @@
+The field arithmetic (a ref10 port), fixed-base Ed25519 multiplication and
+32-byte-input SHA-512 in search.metal are adapted from the MIT-licensed
+solwhitey/solana-vanity-gpu shader at revision
+5777d75065f308ff192d7311b74815e94f70a6ac.
+https://github.com/solwhitey/solana-vanity-gpu/blob/5777d75065f308ff192d7311b74815e94f70a6ac/src/shaders/vanity.metal
+
+The underlying SUPERCOP ref10 implementation is public domain. The Ed25519
+authors are Daniel J. Bernstein, Niels Duif, Tanja Lange, Peter Schwabe,
+and Bo-Yin Yang. https://ed25519.cr.yp.to/software.html
+
+MIT License
+
+Copyright (c) solwhitey/solana-vanity-gpu contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+The shader and table generator were adapted via the MIT-licensed
+sozidatel/stellar-vanity-address-generator, revision 54160091a5d3f47c45329659ef44ad8502e32dc2.
+https://github.com/sozidatel/stellar-vanity-address-generator
+
+MIT License
+
+Copyright (c) 2018 Robert Durst
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
