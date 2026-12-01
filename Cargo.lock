@@ -942,6 +942,7 @@ checksum = "bec47e5bfd1bff0eeaf6d8b485cc1074891a197ab4225d504cb7a1ab88b02bf0"
 name = "yggdrasil-vanity"
 version = "0.1.0"
 dependencies = [
+ "cc",
  "chrono",
  "clap",
  "ed25519-dalek",
