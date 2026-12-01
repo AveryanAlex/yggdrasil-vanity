@@ -233,7 +233,21 @@ fn handle_keypairs(
 }
 
 fn gen_random_seeds(seeds: &mut [u8]) {
-    seeds.par_chunks_exact_mut(128 * 1024).for_each(|seed| {
+    seeds.par_chunks_mut(128 * 1024).for_each(|seed| {
         rand::thread_rng().fill_bytes(seed);
     })
+}
+
+#[cfg(test)]
+mod tests {
+    use super::gen_random_seeds;
+
+    #[test]
+    fn fills_seeds_in_incomplete_chunks() {
+        for batch in [1, 4097] {
+            let mut seeds = vec![0; batch * 32];
+            gen_random_seeds(&mut seeds);
+            assert!(seeds.chunks_exact(32).all(|seed| seed != [0; 32]));
+        }
+    }
 }
